@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "postgres": {
+      "command": "uv",
+      "args": ["--directory", "/ABSOLUTE/PATH/TO/postgres-mcp", "run", "postgres-mcp"],
+      "env": {
+        "DATABASE_URL": "postgresql://mcp_readonly:PASSWORD@localhost:5432/mydb"
+      }
+    }
+  }
+}
